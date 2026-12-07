@@ -1,4 +1,4 @@
-generated_at="2026-11-10 05:25:29";
+generated_at="2026-12-07 15:19:43";
 const symbol = 'ETH-USDT';
 const timeframe = '5m';
 const path = './data/';
